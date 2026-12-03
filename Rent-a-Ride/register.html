@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Rent-a-Ride - affordable self-drive car rental. Demo static website.">
+<title>Register | Rent-a-Ride</title>
+<link rel="icon" href="assets/images/logo.svg">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="register">
+<div id="site-header"></div>
+<main id="main">
+
+<section class="section auth-section"><div class="container"><div class="auth-card card">
+ <h1>Create your account</h1><p class="muted">Takes less than a minute.</p>
+ <div class="notice">Demo only: authentication is frontend-only, stored in your browser's LocalStorage and is NOT secure for real-world use. Do not enter real passwords.</div>
+ <form id="registerForm" novalidate>
+  <div class="field"><label for="rName">Full name</label><input id="rName" type="text" autocomplete="name"><small class="error"></small></div>
+  <div class="field"><label for="rEmail">Email</label><input id="rEmail" type="email" autocomplete="email"><small class="error"></small></div>
+  <div class="field"><label for="rPhone">Mobile number</label><input id="rPhone" type="tel" maxlength="10" inputmode="numeric"><small class="error"></small></div>
+  <div class="field"><label for="rPass">Password (min 6 characters)</label><input id="rPass" type="password" autocomplete="new-password"><small class="error"></small></div>
+  <div class="field"><label for="rPass2">Confirm password</label><input id="rPass2" type="password" autocomplete="new-password"><small class="error"></small></div>
+  <button class="btn btn-primary btn-block" type="submit">Register</button>
+ </form>
+ <p class="center mt-s">Already registered? <a href="login.html">Login</a></p>
+</div></div></section>
+</main>
+<div id="site-footer"></div>
+<script src="js/app.js"></script><script src="js/auth.js"></script>
+</body>
+</html>

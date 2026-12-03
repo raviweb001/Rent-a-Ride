@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Rent-a-Ride - affordable self-drive car rental. Demo static website.">
+<title>Our Cars | Rent-a-Ride</title>
+<link rel="icon" href="assets/images/logo.svg">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="cars">
+<div id="site-header"></div>
+<main id="main">
+<section class="page-hero"><div class="container"><h1>Choose your car</h1><p>Filter by category, fuel, transmission and price.</p></div></section>
+<section class="section"><div class="container listing">
+ <aside class="filters" id="filters">
+  <div class="filters-head"><h3>Filters</h3><button type="button" class="link-btn" id="resetFilters">Reset</button></div>
+  <div class="field"><label for="fSearch">Search by car name</label><input id="fSearch" type="search" placeholder="Search..."></div>
+  <div class="field"><label for="fCat">Category</label><select id="fCat"><option value="">All categories</option></select></div>
+  <div class="field"><label for="fPrice">Max price per day: <b id="fPriceOut"></b></label><input id="fPrice" type="range" min="1000" max="3000" step="100" value="3000"></div>
+  <div class="field"><label for="fFuel">Fuel type</label><select id="fFuel"><option value="">Any fuel</option></select></div>
+  <div class="field"><label for="fTrans">Transmission</label><select id="fTrans"><option value="">Any transmission</option></select></div>
+ </aside>
+ <div class="results">
+  <div class="results-bar">
+   <p id="resultCount" aria-live="polite"></p>
+   <button type="button" class="btn btn-outline btn-sm filter-toggle" id="filterToggle">Filters</button>
+   <div class="field inline"><label for="fSort">Sort by</label><select id="fSort"><option value="">Recommended</option><option value="asc">Price: Low to High</option><option value="desc">Price: High to Low</option></select></div>
+  </div>
+  <div id="carGrid" class="car-grid two"></div>
+ </div>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<script src="js/app.js"></script><script src="js/cars.js"></script>
+</body>
+</html>

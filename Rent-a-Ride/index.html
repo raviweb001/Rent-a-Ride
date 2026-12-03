@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Rent-a-Ride - affordable self-drive car rental. Demo static website.">
+<title>Affordable Car Rental | Rent-a-Ride</title>
+<link rel="icon" href="assets/images/logo.svg">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home">
+<div id="site-header"></div>
+<main id="main">
+
+<section class="hero">
+ <div class="container hero-grid">
+  <div class="hero-text">
+   <span class="pill">Self-drive car rental in Delhi NCR</span>
+   <h1>Rent a car. <span>Hit the road</span> in minutes.</h1>
+   <p>Hatchbacks, sedans and family MPVs at honest daily prices. No hidden charges, simple booking, flexible cancellation.</p>
+   <div class="hero-stats"><div><b>9</b><small>Popular cars</small></div><div><b>8</b><small>Pickup points</small></div><div><b>4.6★</b><small>Avg. rating</small></div></div>
+  </div>
+  <div class="hero-img"><img src="assets/images/hero.svg" alt="Blue hatchback car on a road"></div>
+ </div>
+</section>
+<section class="search-wrap"><div class="container">
+ <form id="heroSearch" class="search-card" novalidate>
+  <div class="field"><label for="hsQ">Car name</label><input id="hsQ" type="text" placeholder="e.g. Swift, Ertiga"></div>
+  <div class="field"><label for="hsLoc">Pickup location</label><select id="hsLoc"></select></div>
+  <div class="field"><label for="hsPick">Pickup date</label><input id="hsPick" type="date"><small class="error"></small></div>
+  <div class="field"><label for="hsRet">Return date</label><input id="hsRet" type="date"><small class="error"></small></div>
+  <button class="btn btn-primary" type="submit">Search Cars</button>
+ </form>
+</div></section>
+<section class="section"><div class="container">
+ <div class="section-head"><h2>Featured cars</h2><p>Our most booked cars, popular with students, families and office-goers.</p></div>
+ <div id="featuredGrid" class="car-grid"></div>
+ <div class="center mt"><a class="btn btn-outline" href="cars.html">View All Cars</a></div>
+</div></section>
+<section class="section alt"><div class="container">
+ <div class="section-head"><h2>Why choose Rent-a-Ride</h2><p>Simple, transparent and built for everyday Indian drivers.</p></div>
+ <div class="feature-grid">
+  <div class="feature"><div class="ico">₹</div><h3>Affordable pricing</h3><p>Daily rates starting at just ₹1,200 with no surprise fees.</p></div>
+  <div class="feature"><div class="ico">✓</div><h3>Clean and sanitised</h3><p>Every car is cleaned and inspected before each trip.</p></div>
+  <div class="feature"><div class="ico">⚡</div><h3>Quick booking</h3><p>Pick dates, see your price instantly and confirm in under 2 minutes.</p></div>
+  <div class="feature"><div class="ico">⛽</div><h3>Petrol and CNG options</h3><p>Choose fuel-efficient cars that suit your budget.</p></div>
+  <div class="feature"><div class="ico">📍</div><h3>Convenient pickup</h3><p>8 pickup points across Delhi NCR including the airport.</p></div>
+  <div class="feature"><div class="ico">☎</div><h3>Friendly support</h3><p>Our team is available every day from 8 AM to 10 PM.</p></div>
+ </div>
+</div></section>
+<section class="section" id="how"><div class="container">
+ <div class="section-head"><h2>How it works</h2><p>Four easy steps from search to steering wheel.</p></div>
+ <div class="steps">
+  <div class="step"><span>1</span><h3>Search</h3><p>Pick your dates, location and car type.</p></div>
+  <div class="step"><span>2</span><h3>Choose</h3><p>Compare cars, prices and specifications.</p></div>
+  <div class="step"><span>3</span><h3>Book</h3><p>Confirm your trip with a demo payment.</p></div>
+  <div class="step"><span>4</span><h3>Drive</h3><p>Collect the keys at your pickup point and go.</p></div>
+ </div>
+</div></section>
+<section class="section alt"><div class="container">
+ <div class="section-head"><h2>What our customers say</h2><p>Sample testimonials for demonstration.</p></div>
+ <div id="testimonials" class="testi-grid"></div>
+</div></section>
+<section class="section" id="faq"><div class="container narrow">
+ <div class="section-head"><h2>Frequently asked questions</h2></div>
+ <div id="faqList" class="faq"></div>
+</div></section>
+<section class="cta"><div class="container"><h2>Ready for your next trip?</h2><p>Browse cars and see your total price before you book.</p><a href="cars.html" class="btn btn-light">Browse Cars</a></div></section>
+
+</main>
+<div id="site-footer"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
